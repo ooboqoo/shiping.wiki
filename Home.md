@@ -1,1 +1,5 @@
-Welcome to the interview-coder-cn wiki!
+欢迎使用「编码解题助手」。
+
+本项目相关的说明文档都维护在本 WIKI 中，大家可通过右侧的导航挑选感兴趣的主题阅读。
+
+有问题请题 Issue，代码贡献请提 PR。感谢使用和参与共建。
