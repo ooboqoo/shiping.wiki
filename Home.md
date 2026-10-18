@@ -1,10 +1,12 @@
-欢迎使用「截屏解题助手」。
+欢迎使用「识屏 Shiping」：屏幕上的内容，截一下，AI 就看懂。
+
+本项目原名「截屏解题助手」（仓库 `interview-coder-cn`），2026 年 10 月起改名为「识屏」，功能不变，升级后原有设置自动保留。为什么改、改了哪些，见 README 的[关于改名](https://github.com/ooboqoo/shiping#关于改名)。
 
 本项目相关的说明文档都维护在本 Wiki 中，大家可通过右侧的导航挑选感兴趣的主题阅读。
 
 ## 安装
 
-- [[直接下载安装包使用]]：下载、Windows 和 macOS 的签名提示、使用步骤
+- [[直接下载安装包使用]]：下载、Windows 和 macOS 的签名提示、从「截屏解题助手」升级、使用步骤
 
 ## 常见问题
 
@@ -17,7 +19,7 @@
 
 ## 提 Issue
 
-上面没找到答案，欢迎 [提 Issue](https://github.com/ooboqoo/interview-coder-cn/issues/new)，并附上：
+上面没找到答案，欢迎 [提 Issue](https://github.com/ooboqoo/shiping/issues/new)，并附上：
 
 - 软件版本（窗口标题旁边）、操作系统及版本
 - 用的平台（API Base URL）和模型

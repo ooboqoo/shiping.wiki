@@ -11,7 +11,7 @@
 - 截图模式：答案区顶部红色的「API 调用失败」，下面一行是平台返回的原文
 - 对话模式：提示卡片上的「生成失败：……」
 
-报错原文基本就能说明问题，对照下面的条目处理即可。提 issue 时请附上报错原文（API Key 记得打码）。1.6 之前的版本不显示报错，只会一直转圈，请先升级到 [最新版](https://github.com/ooboqoo/interview-coder-cn/releases)。
+报错原文基本就能说明问题，对照下面的条目处理即可。提 issue 时请附上报错原文（API Key 记得打码）。1.6 之前的版本不显示报错，只会一直转圈，请先升级到 [最新版](https://github.com/ooboqoo/shiping/releases)。
 
 ## 常用平台的填法
 
@@ -26,7 +26,7 @@
 
 前四个可以在「设置 → AI 模型 → API Base URL」的下拉里直接选。选好后，模型下拉会列出该平台的模型，不支持图片的标「仅文本」；列表里没有的模型可以直接输入新建。
 
-其他平台只要提供 OpenAI 兼容接口都能用（通义千问、Gemini 等），按平台文档填地址和模型名即可，也可以通过 OpenRouter 使用。相关：[#1](https://github.com/ooboqoo/interview-coder-cn/issues/1)、[#34](https://github.com/ooboqoo/interview-coder-cn/issues/34)、[#35](https://github.com/ooboqoo/interview-coder-cn/issues/35)
+其他平台只要提供 OpenAI 兼容接口都能用（通义千问、Gemini 等），按平台文档填地址和模型名即可，也可以通过 OpenRouter 使用。相关：[#1](https://github.com/ooboqoo/shiping/issues/1)、[#34](https://github.com/ooboqoo/shiping/issues/34)、[#35](https://github.com/ooboqoo/shiping/issues/35)
 
 ## 报错 404 或 Not Found
 
@@ -36,7 +36,7 @@ API Base URL 不对，请求发到了不存在的地址。
 - 多复制了路径：软件会自己在地址后面拼 `/chat/completions`，地址里不要再带它
 - 地址前后多了空格或其他字符
 
-相关：[#22](https://github.com/ooboqoo/interview-coder-cn/issues/22)、[#63](https://github.com/ooboqoo/interview-coder-cn/issues/63)、[#66](https://github.com/ooboqoo/interview-coder-cn/issues/66)
+相关：[#22](https://github.com/ooboqoo/shiping/issues/22)、[#63](https://github.com/ooboqoo/shiping/issues/63)、[#66](https://github.com/ooboqoo/shiping/issues/66)
 
 ## 报错 401、Unauthorized 或 invalid api key
 
@@ -52,7 +52,7 @@ API Base URL 不对，请求发到了不存在的地址。
 - 按平台文档或控制台里的模型 ID 填写，大小写也要一致
 - 切换 API Base URL 时，软件会尝试换成新平台的写法；换不了的需要手动改
 
-相关：[#15](https://github.com/ooboqoo/interview-coder-cn/issues/15)、[#24](https://github.com/ooboqoo/interview-coder-cn/issues/24)、[#25](https://github.com/ooboqoo/interview-coder-cn/issues/25)、[#87](https://github.com/ooboqoo/interview-coder-cn/issues/87)
+相关：[#15](https://github.com/ooboqoo/shiping/issues/15)、[#24](https://github.com/ooboqoo/shiping/issues/24)、[#25](https://github.com/ooboqoo/shiping/issues/25)、[#87](https://github.com/ooboqoo/shiping/issues/87)
 
 ## 模型说没看到图片，或回答和截图无关
 
@@ -62,7 +62,7 @@ API Base URL 不对，请求发到了不存在的地址。
 - 平台明确拒绝图片时，软件会自动把这个配置标为仅文本并提示
 - 用中转站时，模型本身支持图片却仍然这样，多半是中转站没有转发图片，换个渠道或联系中转站
 
-相关：[#29](https://github.com/ooboqoo/interview-coder-cn/issues/29)、[#85](https://github.com/ooboqoo/interview-coder-cn/issues/85)
+相关：[#29](https://github.com/ooboqoo/shiping/issues/29)、[#85](https://github.com/ooboqoo/shiping/issues/85)
 
 ## 一直显示「正在生成」，没有输出
 
@@ -71,7 +71,7 @@ API Base URL 不对，请求发到了不存在的地址。
 - **思考模型还在思考**：新版会在答案上方显示「思考过程」；想快一些，可在「设置 → AI 模型」打开「关闭思考」
 - **版本太旧**：1.6 之前的版本不显示报错，请升级后再看报错原文
 
-相关：[#8](https://github.com/ooboqoo/interview-coder-cn/issues/8)、[#9](https://github.com/ooboqoo/interview-coder-cn/issues/9)、[#28](https://github.com/ooboqoo/interview-coder-cn/issues/28)、[#66](https://github.com/ooboqoo/interview-coder-cn/issues/66)
+相关：[#8](https://github.com/ooboqoo/shiping/issues/8)、[#9](https://github.com/ooboqoo/shiping/issues/9)、[#28](https://github.com/ooboqoo/shiping/issues/28)、[#66](https://github.com/ooboqoo/shiping/issues/66)
 
 ## 中转站的 Key 在 Codex、Claude Code 里能用，这里不能用
 
@@ -89,7 +89,7 @@ API Base URL 不对，请求发到了不存在的地址。
   这里就报错，说明这个 Key 不能用于 Chat Completions，需要找中转站换一个支持该接口的 Key。这里正常、软件里不行，再按上面几条核对三项设置；仍然不行，请带上报错原文提 issue
 - 中转站要求额外请求头的，在「设置 → AI 模型 → 高级 → 自定义请求头」里填写，每行一个 `名称: 值`
 
-相关：[#66](https://github.com/ooboqoo/interview-coder-cn/issues/66)、[#98](https://github.com/ooboqoo/interview-coder-cn/issues/98)
+相关：[#66](https://github.com/ooboqoo/shiping/issues/66)、[#98](https://github.com/ooboqoo/shiping/issues/98)
 
 ## 比在 Claude Code 等工具里调用慢
 
@@ -98,7 +98,7 @@ API Base URL 不对，请求发到了不存在的地址。
 - 在「设置 → 截图模式 → 截图区域」框选题目区域，图片更小，处理更快
 - 资料库的内容每次请求都会发送，内容越多越慢
 
-相关：[#17](https://github.com/ooboqoo/interview-coder-cn/issues/17)、[#60](https://github.com/ooboqoo/interview-coder-cn/issues/60)
+相关：[#17](https://github.com/ooboqoo/shiping/issues/17)、[#60](https://github.com/ooboqoo/shiping/issues/60)
 
 ## 改了配置但没生效
 
